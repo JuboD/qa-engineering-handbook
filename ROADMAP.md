@@ -7,9 +7,9 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - Establish repository guidance, architecture decisions, and documentation checks.
 - Define licensing and contribution expectations.
 
-## Handbook content — planned
+## Handbook content — in progress
 
-- Develop focused modules covering quality engineering foundations and test design.
+- Expand quality engineering foundations beyond the first risk-based testing guide, and develop test design modules.
 - Add web, mobile, API, and gaming testing modules.
 - Cover defect investigation, performance and reliability, automation and CI/CD, and QA leadership.
 - Add clearly labeled fictional or properly anonymized case studies, reusable templates, and checklists.

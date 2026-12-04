@@ -6,10 +6,11 @@ A documentation-first project for QA engineers, developers, and engineering lead
 
 ## Current status
 
-This is the initial project foundation, not a completed handbook. Architecture and contribution guidance are available; technical chapters, case studies, templates, checklists, and runnable lab exercises are planned. See the [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
+The handbook is in its early stages. The first foundations guide is available; further modules, case studies, templates, checklists, and runnable lab exercises are planned. See the [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
 
 ## Explore
 
+- [Risk-based testing](docs/01-quality-engineering-foundations/risk-based-testing.md)
 - [Architecture and editorial standards](docs/architecture/README.md)
 - [Architecture decision record](docs/architecture/decisions/0001-modular-handbook.md)
 - [Contributing](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md)
