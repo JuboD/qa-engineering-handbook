@@ -1,1 +1,19 @@
-
+name: Documentation quality
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check Markdown
+        run: npx --yes markdownlint-cli2@0.18.1 '**/*.md'
+      - name: Check local Markdown links
+        run: python3 .github/scripts/check_local_links.py
