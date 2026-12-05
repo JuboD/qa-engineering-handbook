@@ -11,6 +11,7 @@ The handbook is in its early stages. The first foundations guide is available; f
 ## Explore
 
 - [Risk-based testing](docs/01-quality-engineering-foundations/risk-based-testing.md)
+- [Risk assessment worksheet](docs/01-quality-engineering-foundations/risk-assessment-worksheet.md)
 - [Architecture and editorial standards](docs/architecture/README.md)
 - [Architecture decision record](docs/architecture/decisions/0001-modular-handbook.md)
 - [Contributing](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md)
