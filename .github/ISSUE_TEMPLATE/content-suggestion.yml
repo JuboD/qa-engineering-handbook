@@ -1,0 +1,27 @@
+name: Content suggestion
+description: Propose a chapter, case study, template, or exercise
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: Proposed topic and intended audience
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Learning objective and practical value
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Suggested scope, example, and references
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Publication safety
+      options:
+        - label: Any example is fictional or suitable for authorized public sharing.
+          required: true

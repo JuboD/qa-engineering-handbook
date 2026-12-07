@@ -2,22 +2,34 @@
 
 **Practical software testing, defect investigation, and quality engineering.**
 
-A documentation-first project for QA engineers, developers, and engineering leaders. It aims to explain risk-based testing, investigation, and reliability across web, mobile, API, and gaming systems, from foundations through advanced topics.
+A documentation-first knowledge base for QA engineers, developers, and engineering leaders. It approaches software quality through risk-based testing, technical investigation, and reliability across web, mobile, API, and gaming systems, from foundations to advanced topics.
 
 ## Current status
 
-The handbook is in its early stages. The first foundations guide is available; further modules, case studies, templates, checklists, and runnable lab exercises are planned. See the [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
+The handbook is under active development. The first foundations collection is available, including practical examples and a risk assessment worksheet. Later chapters, case studies, templates, checklists, and runnable lab exercises are planned.
 
-## Explore
-
-- [Risk-based testing](docs/01-quality-engineering-foundations/risk-based-testing.md)
+- [Handbook index](docs/README.md) — all 12 chapters and their status.
+- [Chapter I — Quality engineering foundations](docs/01-quality-engineering-foundations/README.md)
 - [Risk assessment worksheet](docs/01-quality-engineering-foundations/risk-assessment-worksheet.md)
+- [Glossary](docs/glossary.md) and [references](docs/references.md)
 - [Architecture and editorial standards](docs/architecture/README.md)
-- [Architecture decision record](docs/architecture/decisions/0001-modular-handbook.md)
-- [Contributing](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md)
-- [Licensing and attribution](LICENSE)
+- [Roadmap](ROADMAP.md) and [changelog](CHANGELOG.md)
 
-Examples must be fictional or appropriately anonymized and must never contain confidential employer or customer information. Hypotheses must be identified as such, not presented as confirmed root causes.
+## Engineering approach
+
+- Shared quality ownership, risk-based coverage, and meaningful evidence.
+- Practical investigation that distinguishes symptoms, hypotheses, and confirmed findings.
+- Cross-platform testing and explicit limitations.
+- Maintainable automation and reliable feedback.
+- Fictional or appropriately anonymized examples without confidential employer or customer information.
+
+## Contributing
+
+Technical corrections and practical improvements are welcome. See the [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), and [security policy](SECURITY.md).
+
+## Maintainer
+
+Maintained by [JuboD](https://github.com/JuboD), a Senior QA Engineer with experience across web, iOS, Android, and gaming.
 
 ## License
 

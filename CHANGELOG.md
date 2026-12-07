@@ -6,8 +6,15 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Contribution issue forms, pull request template, security policy, and editor and ignore conventions.
+- Handbook index, glossary, and reference directory.
+- Chapter I navigation and guides on QA, QC, quality engineering, development and testing lifecycles, testing principles, test levels and types, and quality ownership.
 - A reusable risk assessment worksheet for planning and release review.
 - A practical risk-based testing guide with a fictional payment retry scenario, assessment guidance, and a release review checklist.
 - Initial project overview, roadmap, contribution guidance, code of conduct, and licensing notices.
 - Modular architecture and initial decision record.
 - Documentation quality checks.
+
+### Changed
+
+- Updated the main README, architecture status, and roadmap to reflect the current published content and remaining milestones.

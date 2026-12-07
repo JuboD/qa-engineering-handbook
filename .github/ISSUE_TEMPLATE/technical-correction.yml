@@ -1,0 +1,30 @@
+name: Technical correction
+description: Report an inaccurate or outdated technical claim
+title: "[Correction] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File or section
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Current claim and proposed correction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Authoritative reference or controlled reproduction
+      description: Identify applicable versions, assumptions, and limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Publication safety
+      options:
+        - label: I have excluded confidential material and sensitive data.
+          required: true

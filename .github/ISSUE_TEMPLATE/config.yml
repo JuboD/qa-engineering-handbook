@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security reporting policy
+    url: https://github.com/JuboD/qa-engineering-handbook/blob/main/SECURITY.md
+    about: Read the policy before reporting sensitive security concerns.

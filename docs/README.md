@@ -1,0 +1,27 @@
+# Handbook index
+
+The handbook is developed incrementally. Only published destinations are linked. Planned chapters are shown to make the full scope transparent.
+
+| Chapter | Subject | Status |
+| --- | --- | --- |
+| I | [Quality engineering foundations](01-quality-engineering-foundations/README.md) | Initial collection published; review ongoing |
+| II | Test design techniques | Planned |
+| III | Web application testing | Planned |
+| IV | Mobile application testing | Planned |
+| V | API and backend testing | Planned |
+| VI | Gaming quality assurance | Planned |
+| VII | Defect investigation and reporting | Planned |
+| VIII | Performance and reliability | Planned |
+| IX | Test automation and CI/CD | Planned |
+| X | QA processes and leadership | Planned |
+| XI | Case studies | Planned |
+| XII | Templates, checklists, and resources | Planned |
+
+## Supporting material
+
+- [Glossary](glossary.md)
+- [Reference directory](references.md)
+- [Architecture and editorial approach](architecture/README.md)
+- [Roadmap](../ROADMAP.md)
+
+Return to the [project overview](../README.md).

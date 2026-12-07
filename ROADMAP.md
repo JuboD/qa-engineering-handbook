@@ -2,23 +2,48 @@
 
 Milestones describe intended work, not release promises. Ordering may change as content is reviewed.
 
-## Foundation — initial version
+## v0.1 — Project foundation
 
-- Establish repository guidance, architecture decisions, and documentation checks.
-- Define licensing and contribution expectations.
+- [x] Project overview, architecture decision, licensing, and contribution guidance.
+- [x] Markdown and local-link CI configuration.
+- [x] GitHub issue forms, pull request template, security policy, and editor conventions.
+- [x] Handbook navigation, glossary, and reference directory.
+- [ ] Review external-link automation and workflow results before declaring the foundation stable.
 
-## Handbook content — in progress
+## v0.2 — Core methodologies
 
-- Expand quality engineering foundations beyond the first risk-based testing guide, and develop test design modules.
-- Add web, mobile, API, and gaming testing modules.
-- Cover defect investigation, performance and reliability, automation and CI/CD, and QA leadership.
-- Add clearly labeled fictional or properly anonymized case studies, reusable templates, and checklists.
-- Specify learning objectives, prerequisites, authoritative references, and review criteria as each module is developed.
+- [x] Initial Chapter I foundations collection and risk assessment worksheet.
+- [ ] Maintainer review and refinement of Chapter I.
+- [ ] Chapter II test design techniques with worked examples and coverage criteria.
 
-## QA Engineering Lab — planned
+## v0.3 — Web and mobile
 
-Design safe, reproducible exercises and synthetic test data before choosing tools or publishing runnable examples. Document setup, expected behavior, cleanup, and limitations for each exercise.
+Chapters III and IV, platform behavior, and testing checklists.
 
-## Documentation website — later
+## v0.4 — Defect investigation
 
-Evaluate MkDocs and GitHub Pages after content and navigation mature. No website is deployed yet.
+Chapter VII, evidence collection, and the first fictional case studies.
+
+## v0.5 — API and reliability
+
+Chapters V and VIII, asynchronous behavior, data integrity, performance, and recovery.
+
+## v0.6 — Gaming QA
+
+Chapter VI, game state, progression, persistence, and multiplayer testing.
+
+## v0.7 — Automation engineering
+
+Chapter IX and selected reproducible web, API, and mobile examples. Design safe QA Engineering Lab exercises with synthetic data, setup, expected behavior, and cleanup.
+
+## v0.8 — Processes and leadership
+
+Chapter X, release decisions, quality metrics, and collaboration.
+
+## v0.9 — Handbook consolidation
+
+Complete remaining case studies, reusable templates, checklists, interview resources, reference review, and editorial consistency.
+
+## v1.0 — First stable edition
+
+Reviewed content, validated examples, and a searchable website using MkDocs and GitHub Pages if suitable. No website is currently deployed.
