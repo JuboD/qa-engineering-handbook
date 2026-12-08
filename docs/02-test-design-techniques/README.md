@@ -10,6 +10,11 @@ Test design turns product behavior and risk into observable test conditions, rep
 | [Boundary value analysis](boundary-value-analysis.md) | Values surrounding thresholds | Game inventory quantity |
 | [Decision tables](decision-tables.md) | Business-rule combinations | Media playback entitlement |
 | [State transition testing](state-transition-testing.md) | States, events, and transitions | Asynchronous mobile save |
+| [Pairwise testing](pairwise-testing.md) | Feasible two-way parameter interactions | Mobile notification preferences |
+| [Exploratory testing](exploratory-testing.md) | Adaptive risk investigation | Stale state after tab switching |
+| [Error guessing](error-guessing.md) | Failure-pattern-driven test ideas | Repeated deep links |
+| [Negative testing and edge cases](negative-testing-and-edge-cases.md) | Safe handling of unexpected conditions | Profile image upload |
+| [Test oracles and invariants](test-oracles-and-invariants.md) | Meaningful outcome assertions | Inventory conservation |
 
 ## Learning outcomes
 
@@ -27,12 +32,16 @@ Test design turns product behavior and risk into observable test conditions, rep
 | Where does behavior change on an ordered scale? | Boundary value analysis |
 | Which combinations of conditions change the decision? | Decision table testing |
 | Does prior state or event order affect the outcome? | State transition testing |
+| Which configuration interactions need coverage? | Pairwise testing |
+| What uncertainty needs investigation during execution? | Exploratory testing and error guessing |
+| What should happen when prerequisites fail? | Negative testing |
+| What evidence establishes acceptable behavior? | Test oracles and invariants |
 
 Combine techniques where appropriate. For example, derive quantity boundaries first, then evaluate whether a promotion applies at those quantities under different membership conditions.
 
-## Planned follow-up
+## Review status
 
-Pairwise testing, exploratory testing, error guessing, negative testing, edge-case identification, and test oracles and invariants are planned. The four published guides are an initial collection, not the completed chapter.
+All originally planned Chapter II topics now have an initial guide. Technical and maintainer review remain pending. Combine the techniques in realistic scenarios rather than treating them as interchangeable coverage metrics.
 
 Read [risk-based testing](../01-quality-engineering-foundations/risk-based-testing.md) to prioritize coverage and return to the [handbook index](../README.md).
 

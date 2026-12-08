@@ -5,7 +5,7 @@ The handbook is developed incrementally. Only published destinations are linked.
 | Chapter | Subject | Status |
 | --- | --- | --- |
 | I | [Quality engineering foundations](01-quality-engineering-foundations/README.md) | Initial collection published; review ongoing |
-| II | [Test design techniques](02-test-design-techniques/README.md) | Four core techniques published; additional techniques planned |
+| II | [Test design techniques](02-test-design-techniques/README.md) | Initial technique collection published; review ongoing |
 | III | Web application testing | Planned |
 | IV | Mobile application testing | Planned |
 | V | API and backend testing | Planned |
