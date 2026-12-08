@@ -14,7 +14,8 @@ Milestones describe intended work, not release promises. Ordering may change as 
 
 - [x] Initial Chapter I foundations collection and risk assessment worksheet.
 - [ ] Maintainer review and refinement of Chapter I.
-- [ ] Chapter II test design techniques with worked examples and coverage criteria.
+- [x] Publish equivalence partitioning, boundary value analysis, decision tables, and state transition testing with worked examples and coverage criteria.
+- [ ] Extend Chapter II with pairwise testing, exploratory testing, error guessing, negative testing, edge cases, and test oracles and invariants.
 
 ## v0.3 — Web and mobile
 

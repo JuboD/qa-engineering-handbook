@@ -6,10 +6,11 @@ A documentation-first knowledge base for QA engineers, developers, and engineeri
 
 ## Current status
 
-The handbook is under active development. The first foundations collection is available, including practical examples and a risk assessment worksheet. Later chapters, case studies, templates, checklists, and runnable lab exercises are planned.
+The handbook is under active development. The foundations collection and the first test design guides are available, including practical examples and a risk assessment worksheet. Additional techniques, later chapters, case studies, templates, checklists, and runnable lab exercises are planned.
 
 - [Handbook index](docs/README.md) — all 12 chapters and their status.
 - [Chapter I — Quality engineering foundations](docs/01-quality-engineering-foundations/README.md)
+- [Chapter II — Test design techniques](docs/02-test-design-techniques/README.md)
 - [Risk assessment worksheet](docs/01-quality-engineering-foundations/risk-assessment-worksheet.md)
 - [Glossary](docs/glossary.md) and [references](docs/references.md)
 - [Architecture and editorial standards](docs/architecture/README.md)

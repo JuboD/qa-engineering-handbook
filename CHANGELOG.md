@@ -6,6 +6,8 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter II index and four practical guides on equivalence partitioning, boundary value analysis, decision tables, and state transition testing.
+
 - Contribution issue forms, pull request template, security policy, and editor and ignore conventions.
 - Handbook index, glossary, and reference directory.
 - Chapter I navigation and guides on QA, QC, quality engineering, development and testing lifecycles, testing principles, test levels and types, and quality ownership.
