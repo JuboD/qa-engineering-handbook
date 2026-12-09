@@ -20,7 +20,9 @@ Milestones describe intended work, not release promises. Ordering may change as 
 
 ## v0.3 — Web and mobile
 
-Chapters III and IV, platform behavior, and testing checklists.
+- [x] Publish initial Chapter III guides on responsive layout and form validation.
+- [ ] Extend Chapter III with browser compatibility, navigation, authentication, authorization, sessions, networking, caching, accessibility, and regression checklists.
+- [ ] Develop Chapter IV mobile platform behavior and testing checklists.
 
 ## v0.4 — Defect investigation
 

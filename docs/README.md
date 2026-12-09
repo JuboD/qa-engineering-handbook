@@ -6,7 +6,7 @@ The handbook is developed incrementally. Only published destinations are linked.
 | --- | --- | --- |
 | I | [Quality engineering foundations](01-quality-engineering-foundations/README.md) | Initial collection published; review ongoing |
 | II | [Test design techniques](02-test-design-techniques/README.md) | Initial technique collection published; review ongoing |
-| III | Web application testing | Planned |
+| III | [Web application testing](03-web-application-testing/README.md) | Initial layout and form guides published |
 | IV | Mobile application testing | Planned |
 | V | API and backend testing | Planned |
 | VI | Gaming quality assurance | Planned |
