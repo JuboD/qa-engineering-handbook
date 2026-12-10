@@ -6,8 +6,8 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter III guides on browser compatibility and navigation, routing, and history.
 - Chapter III index and practical guides on responsive layout testing and form validation and submission.
-
 - Chapter II guides on pairwise testing, exploratory testing, error guessing, negative testing and edge cases, and test oracles and invariants.
 - Chapter II index and four practical guides on equivalence partitioning, boundary value analysis, decision tables, and state transition testing.
 - Contribution issue forms, pull request template, security policy, and editor and ignore conventions.

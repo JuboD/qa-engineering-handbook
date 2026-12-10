@@ -1,6 +1,6 @@
 # Chapter III — Web application testing
 
-Web quality depends on the browser, application state, network, and authoritative service. This collection starts with observable browser behavior and form submission.
+Web quality depends on the browser, application state, network, and authoritative service. This collection covers observable browser behavior, form submission, compatibility, and navigation.
 
 ## Published guides
 
@@ -8,6 +8,8 @@ Web quality depends on the browser, application state, network, and authoritativ
 | --- | --- |
 | [Responsive layout testing](responsive-layout-testing.md) | Viewport boundaries, overflow, zoom, and input modes |
 | [Form validation and submission](form-validation-and-submission.md) | Native constraints, service validation, and duplicate submissions |
+| [Browser compatibility testing](browser-compatibility-testing.md) | Environment matrices, real devices, and diagnostic isolation |
+| [Navigation and history](navigation-and-history.md) | Direct routes, history traversal, restoration, and response ordering |
 
 ## Approach
 
@@ -17,6 +19,6 @@ Use [Chapter II](../02-test-design-techniques/README.md) to derive representativ
 
 ## Planned coverage
 
-Browser compatibility, navigation and routing, authentication and authorization, session lifecycle, network and caching behavior, accessibility, and web regression checklists remain planned.
+Authentication and authorization, session lifecycle, network and caching behavior, accessibility, and web regression checklists remain planned.
 
 Return to the [handbook index](../README.md).
