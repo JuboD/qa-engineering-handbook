@@ -6,6 +6,8 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter III guides on network failure and recovery, HTTP caching, and service worker offline behavior.
+
 - Chapter III guides on authentication, authorization, and session lifecycle testing, including access matrices and timeout boundaries.
 - Chapter III guides on browser compatibility and navigation, routing, and history.
 - Chapter III index and practical guides on responsive layout testing and form validation and submission.

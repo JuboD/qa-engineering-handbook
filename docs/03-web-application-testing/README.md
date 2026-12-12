@@ -1,6 +1,6 @@
 # Chapter III — Web application testing
 
-Web quality depends on the browser, application state, network, and authoritative service. This collection covers observable browser behavior, form submission, compatibility, navigation, identity, and session lifecycle.
+Web quality depends on the browser, application state, network, and authoritative service. This collection covers observable browser behavior, form submission, compatibility, navigation, identity, session lifecycle, networking, and caching.
 
 ## Published guides
 
@@ -12,6 +12,8 @@ Web quality depends on the browser, application state, network, and authoritativ
 | [Navigation and history](navigation-and-history.md) | Direct routes, history traversal, restoration, and response ordering |
 | [Authentication and authorization](authentication-and-authorization.md) | Identity, role, ownership, and tenant access decisions |
 | [Session lifecycle testing](session-lifecycle-testing.md) | Expiry, logout, renewal races, and multi-tab state |
+| [Network behavior testing](network-behavior-testing.md) | Failure layers, ambiguous writes, retries, and recovery |
+| [HTTP caching and offline behavior](http-caching-and-offline-behavior.md) | Freshness, validation, worker lifecycle, and isolation |
 
 ## Approach
 
@@ -21,6 +23,6 @@ Use [Chapter II](../02-test-design-techniques/README.md) to derive representativ
 
 ## Planned coverage
 
-Network and caching behavior, accessibility, and web regression checklists remain planned.
+Accessibility and web regression checklists remain planned.
 
 Return to the [handbook index](../README.md).
