@@ -24,7 +24,8 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - [x] Extend Chapter III with browser compatibility and navigation testing.
 - [x] Extend Chapter III with authentication, authorization, and session lifecycle testing.
 - [x] Extend Chapter III with network behavior, HTTP caching, and offline recovery.
-- [ ] Extend Chapter III with accessibility and web regression checklists.
+- [x] Extend Chapter III with accessibility and web regression checklists.
+- [ ] Review Chapter III for technical accuracy and coverage before declaring it complete.
 - [ ] Develop Chapter IV mobile platform behavior and testing checklists.
 
 ## v0.4 — Defect investigation
