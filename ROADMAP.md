@@ -26,7 +26,8 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - [x] Extend Chapter III with network behavior, HTTP caching, and offline recovery.
 - [x] Extend Chapter III with accessibility and web regression checklists.
 - [ ] Review Chapter III for technical accuracy and coverage before declaring it complete.
-- [ ] Develop Chapter IV mobile platform behavior and testing checklists.
+- [x] Publish Chapter IV platform architecture and lifecycle restoration guides.
+- [ ] Extend Chapter IV with permissions, links, notifications, installation and migration, compatibility, and regression checklists.
 
 ## v0.4 — Defect investigation
 

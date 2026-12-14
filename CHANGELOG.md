@@ -6,6 +6,8 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter IV index and guides on mobile platform architecture, lifecycle, and state restoration.
+
 - Chapter III accessibility testing guide and reusable web regression checklist.
 - Chapter III guides on network failure and recovery, HTTP caching, and service worker offline behavior.
 - Chapter III guides on authentication, authorization, and session lifecycle testing, including access matrices and timeout boundaries.
