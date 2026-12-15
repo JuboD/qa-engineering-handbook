@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter IV guides on permissions, system interactions, and external link routing.
 - Chapter IV index and guides on mobile platform architecture, lifecycle, and state restoration.
 
 - Chapter III accessibility testing guide and reusable web regression checklist.

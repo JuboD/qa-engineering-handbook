@@ -8,11 +8,10 @@ Mobile quality engineering requires testing beyond screen interactions: operatin
 | --- | --- |
 | [Mobile platform architecture](mobile-platform-architecture.md) | iOS and Android execution boundaries, environment selection, and evidence |
 | [Lifecycle and state restoration](lifecycle-and-state-restoration.md) | Interruptions, recreation, process loss, and durable state |
+| [Permissions and system interactions](permissions-and-system-interactions.md) | Authorization states, revocation, resource access, and recovery |
+| [Deep links and App Links](deep-links-and-app-links.md) | Domain association, routing, authorization, and navigation |
 
 ## Planned coverage
-
-- Permissions and system interactions.
-- Deep links, Universal Links, and Android App Links.
 - Push notifications and delivery behavior.
 - Installation, updates, and data migration.
 - Device fragmentation and compatibility.
