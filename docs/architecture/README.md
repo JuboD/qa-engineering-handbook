@@ -25,6 +25,6 @@ Case studies must distinguish observed evidence from possible causes and confirm
 
 ## Quality gates
 
-Documentation CI checks Markdown style and local Markdown links. External URLs and anchors are not currently checked by the local script. Reviewers remain responsible for technical accuracy and attribution. A future lab should add deterministic tests and cleanup instructions before exercises are accepted.
+Documentation CI checks Markdown style and local Markdown links. The local-link step runs even if Markdown lint fails, provided checkout succeeded and the job was not cancelled. Workflow actions are pinned to reviewed commit SHAs, and the checkout step does not persist Git credentials. External URLs and anchors are not currently checked by the local script. See the [local validation instructions](../../CONTRIBUTING.md#local-documentation-validation). Reviewers remain responsible for technical accuracy and attribution. A future lab should add deterministic tests and cleanup instructions before exercises are accepted.
 
 Use focused commits and pull requests when appropriate. Contribution forms and the pull request template help standardize review. A documentation site is deferred until content and navigation justify it.

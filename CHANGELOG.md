@@ -27,4 +27,10 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Changed
 
+- Upgraded and pinned the documentation workflow actions to Node.js 24-based action releases while retaining Node.js 22 for the Markdown tool. Local-link checks now run independently of Markdown lint failures after a successful checkout. Documented the matching local validation commands.
+
 - Updated the main README, architecture status, and roadmap to reflect the current published content and remaining milestones.
+
+### Fixed
+
+- Restored a missing blank line before the mobile chapter's planned-coverage list, resolving MD022 and MD032 in workflow run 23.
