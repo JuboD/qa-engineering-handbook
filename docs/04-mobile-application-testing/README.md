@@ -12,6 +12,7 @@ Mobile quality engineering requires testing beyond screen interactions: operatin
 | [Deep links and App Links](deep-links-and-app-links.md) | Domain association, routing, authorization, and navigation |
 
 ## Planned coverage
+
 - Push notifications and delivery behavior.
 - Installation, updates, and data migration.
 - Device fragmentation and compatibility.
