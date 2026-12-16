@@ -28,7 +28,8 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - [ ] Review Chapter III for technical accuracy and coverage before declaring it complete.
 - [x] Publish Chapter IV platform architecture and lifecycle restoration guides.
 - [x] Extend Chapter IV with permissions and external link testing.
-- [ ] Extend Chapter IV with notifications, installation and migration, compatibility, and regression checklists.
+- [x] Extend Chapter IV with notifications, installation, updates, and migration.
+- [ ] Extend Chapter IV with compatibility and regression checklists.
 
 ## v0.4 — Defect investigation
 

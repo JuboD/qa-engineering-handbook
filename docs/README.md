@@ -7,7 +7,7 @@ The handbook is developed incrementally. Only published destinations are linked.
 | I | [Quality engineering foundations](01-quality-engineering-foundations/README.md) | Initial collection published; review ongoing |
 | II | [Test design techniques](02-test-design-techniques/README.md) | Initial technique collection published; review ongoing |
 | III | [Web application testing](03-web-application-testing/README.md) | Initial guide collection and regression checklist published; review ongoing |
-| IV | [Mobile application testing](04-mobile-application-testing/README.md) | Platform, lifecycle, permission, and link guides published; in progress |
+| IV | [Mobile application testing](04-mobile-application-testing/README.md) | Platform, lifecycle, permission, link, notification, and update guides published; in progress |
 | V | API and backend testing | Planned |
 | VI | Gaming quality assurance | Planned |
 | VII | Defect investigation and reporting | Planned |
