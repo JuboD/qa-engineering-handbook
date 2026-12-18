@@ -6,7 +6,7 @@ The repository is documentation-first and modular. Publish focused, reviewed doc
 
 | Location | Intended contents | Status |
 | --- | --- | --- |
-| `docs/` | Foundations, design, web, mobile, API, gaming, investigation, reliability, automation, leadership | Foundation, test design, initial web testing collections, and first mobile guides published; others planned |
+| `docs/` | Foundations, design, web, mobile, API, gaming, investigation, reliability, automation, leadership | Initial foundations, test design, web, and mobile collections published; others planned |
 | `case-studies/` | Labeled scenarios, evidence, hypotheses, verification, and regression coverage | Planned |
 | `templates/`, `checklists/`, `resources/` | Reusable professional resources | Planned |
 | `examples/` | Documented code and synthetic data | Planned |

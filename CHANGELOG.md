@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter IV device compatibility testing guide and reusable mobile regression checklist, completing the initial mobile topic collection.
 - Chapter IV guides on push notification delivery and installation, updates, and data migration.
 - Chapter IV guides on permissions, system interactions, and external link routing.
 - Chapter IV index and guides on mobile platform architecture, lifecycle, and state restoration.

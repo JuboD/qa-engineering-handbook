@@ -12,12 +12,11 @@ Mobile quality engineering requires testing beyond screen interactions: operatin
 | [Deep links and App Links](deep-links-and-app-links.md) | Domain association, routing, authorization, and navigation |
 | [Push notification testing](push-notification-testing.md) | Registration, delivery evidence, account isolation, and routing |
 | [Installation, updates, and data migration](installation-updates-and-migration.md) | Upgrade paths, persistent data integrity, and recovery |
+| [Device compatibility testing](device-compatibility-testing.md) | Environment selection, adaptive layouts, hardware boundaries, and evidence |
+| [Mobile regression checklist](mobile-regression-checklist.md) | Prioritization, cross-platform regression, evidence, and release readiness |
 
-## Planned coverage
-
-- Device fragmentation and compatibility.
-- Mobile regression checklist.
+## Review status
 
 Use [test design techniques](../02-test-design-techniques/README.md) to derive coverage and [network behavior testing](../03-web-application-testing/network-behavior-testing.md) for shared transport risks. Return to the [handbook index](../README.md).
 
-Initial publication is in progress; final technical review remains pending.
+All initially planned mobile topics have published guides. Technical and maintainer review remain pending.
