@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter VII index and evidence collection and defect isolation guide with a fictional retry investigation and reusable evidence record.
 - Chapter IV device compatibility testing guide and reusable mobile regression checklist, completing the initial mobile topic collection.
 - Chapter IV guides on push notification delivery and installation, updates, and data migration.
 - Chapter IV guides on permissions, system interactions, and external link routing.
