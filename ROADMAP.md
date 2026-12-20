@@ -35,7 +35,8 @@ Milestones describe intended work, not release promises. Ordering may change as 
 ## v0.4 — Defect investigation
 
 - [x] Publish Chapter VII index and evidence collection and defect isolation guide.
-- [ ] Extend Chapter VII with defect reporting, severity assessment, and root-cause verification.
+- [x] Extend Chapter VII with defect reporting and severity assessment.
+- [ ] Extend Chapter VII with root-cause verification and regression design.
 - [ ] Publish the first fictional case studies.
 
 ## v0.5 — API and reliability

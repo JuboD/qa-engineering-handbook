@@ -5,10 +5,10 @@ Investigate failures through controlled reproduction, evidence correlation, and 
 ## Published guides
 
 - [Evidence collection and defect isolation](evidence-collection-and-defect-isolation.md) — practical investigation workflow and fictional asynchronous failure.
+- [Defect reporting and severity assessment](defect-reporting-and-severity.md) — actionable reports, impact classification and triage.
 
 ## Planned coverage
 
-- Defect reporting and severity assessment.
 - Root-cause verification and regression design.
 - Fictional investigation case studies.
 
