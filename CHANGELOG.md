@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter VII root-cause verification and regression design guide with a fictional asynchronous search scenario and causal evidence checklist.
 - Chapter VII defect reporting and severity assessment guide with an original report structure, triage criteria and fictional mobile example.
 - Chapter VII index and evidence collection and defect isolation guide with a fictional retry investigation and reusable evidence record.
 - Chapter IV device compatibility testing guide and reusable mobile regression checklist, completing the initial mobile topic collection.

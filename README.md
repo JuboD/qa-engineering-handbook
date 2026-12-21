@@ -6,7 +6,7 @@ A documentation-first knowledge base for QA engineers, developers, and engineeri
 
 ## Current status
 
-The handbook is under active development. The initial foundations, test design, web testing (including accessibility and regression), and mobile testing (including compatibility and regression) collections are available, including practical examples and a risk assessment worksheet. Defect investigation and reporting guides are also available. Technical review, later chapters, case studies, templates, checklists, and runnable lab exercises remain planned.
+The handbook is under active development. The initial foundations, test design, web testing (including accessibility and regression), and mobile testing (including compatibility and regression) collections are available, including practical examples and a risk assessment worksheet. Defect investigation, reporting, and root-cause verification guides are also available. Technical review, later chapters, case studies, templates, checklists, and runnable lab exercises remain planned.
 
 - [Handbook index](docs/README.md) — all 12 chapters and their status.
 - [Chapter I — Quality engineering foundations](docs/01-quality-engineering-foundations/README.md)
