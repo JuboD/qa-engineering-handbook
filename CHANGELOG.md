@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter VII first fictional investigation case study on duplicate records after a retry, including evidence timeline, competing hypotheses, bounded causal finding, controlled regression matrix, and handoff checklist.
 - Chapter VII root-cause verification and regression design guide with a fictional asynchronous search scenario and causal evidence checklist.
 - Chapter VII defect reporting and severity assessment guide with an original report structure, triage criteria and fictional mobile example.
 - Chapter VII index and evidence collection and defect isolation guide with a fictional retry investigation and reusable evidence record.
@@ -32,10 +33,12 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Changed
 
-- Upgraded and pinned the documentation workflow actions to Node.js 24-based action releases while retaining Node.js 22 for the Markdown tool. Local-link checks now run independently of Markdown lint failures after a successful checkout. Documented the matching local validation commands.
-
+- Fixed Chapter VII heading spacing so the planned-coverage section is separated from the preceding guide list, addressing the Markdown heading-spacing failure observed in documentation workflow run 30.
+- Updated Chapter VII navigation, handbook index, and roadmap to reflect the first published fictional investigation case study.
+- Upgraded and pinned the documentation workflow actions to Node.js 24-based action releases while retaining Node.js 22 for the Markdown tool. Local-link checks now run independently of Markdown lint failures after a successful checkout and documented the matching local validation commands.
 - Updated the main README, architecture status, and roadmap to reflect the current published content and remaining milestones.
 
 ### Fixed
 
 - Restored a missing blank line before the mobile chapter's planned-coverage list, resolving MD022 and MD032 in workflow run 23.
+- Added the missing blank line before the Chapter VII planned-coverage heading after workflow run 30 failed the Markdown check; local-link validation had passed.

@@ -10,7 +10,7 @@ The handbook is developed incrementally. Only published destinations are linked.
 | IV | [Mobile application testing](04-mobile-application-testing/README.md) | Initial guide collection and regression checklist published; review ongoing |
 | V | API and backend testing | Planned |
 | VI | Gaming quality assurance | Planned |
-| VII | [Defect investigation and reporting](07-defect-investigation-and-reporting/README.md) | Evidence collection, defect reporting, and root-cause verification guides published; in progress |
+| VII | [Defect investigation and reporting](07-defect-investigation-and-reporting/README.md) | Three guides and first fictional investigation case study published; in progress |
 | VIII | Performance and reliability | Planned |
 | IX | Test automation and CI/CD | Planned |
 | X | QA processes and leadership | Planned |

@@ -37,7 +37,7 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - [x] Publish Chapter VII index and evidence collection and defect isolation guide.
 - [x] Extend Chapter VII with defect reporting and severity assessment.
 - [x] Extend Chapter VII with root-cause verification and regression design.
-- [ ] Publish the first fictional case studies.
+- [x] Publish the first fictional investigation case study with evidence, competing hypotheses, causal findings, and regression coverage.
 
 ## v0.5 — API and reliability
 
