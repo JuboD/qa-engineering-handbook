@@ -13,6 +13,7 @@ The handbook is under active development. The initial foundations, test design, 
 - [Chapter II — Test design techniques](docs/02-test-design-techniques/README.md)
 - [Chapter III — Web application testing](docs/03-web-application-testing/README.md)
 - [Chapter IV — Mobile application testing](docs/04-mobile-application-testing/README.md)
+- [Chapter V — API and backend testing](docs/05-api-and-backend-testing/README.md)
 - [Chapter VII — Defect investigation and reporting](docs/07-defect-investigation-and-reporting/README.md)
 - [Risk assessment worksheet](docs/01-quality-engineering-foundations/risk-assessment-worksheet.md)
 - [Glossary](docs/glossary.md) and [references](docs/references.md)

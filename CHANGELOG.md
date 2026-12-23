@@ -6,6 +6,8 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter V index and API contract testing and schema validation guide covering OpenAPI 3.1.1, JSON Schema presence/nullability, HTTP method semantics, authorization matrices, negative testing, and consumer compatibility.
+
 - Chapter VII first fictional investigation case study on duplicate records after a retry, including evidence timeline, competing hypotheses, bounded causal finding, controlled regression matrix, and handoff checklist.
 - Chapter VII root-cause verification and regression design guide with a fictional asynchronous search scenario and causal evidence checklist.
 - Chapter VII defect reporting and severity assessment guide with an original report structure, triage criteria and fictional mobile example.
@@ -40,5 +42,6 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Fixed
 
+- Added the required final newline to the Chapter VII duplicate-record retry case study after workflow run 31 reported MD047; its local-link check had passed.
 - Restored a missing blank line before the mobile chapter's planned-coverage list, resolving MD022 and MD032 in workflow run 23.
 - Added the missing blank line before the Chapter VII planned-coverage heading after workflow run 30 failed the Markdown check; local-link validation had passed.
