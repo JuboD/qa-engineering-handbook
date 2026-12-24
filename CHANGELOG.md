@@ -6,8 +6,8 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
-- Chapter V index and API contract testing and schema validation guide covering OpenAPI 3.1.1, JSON Schema presence/nullability, HTTP method semantics, authorization matrices, negative testing, and consumer compatibility.
-
+- Chapter V authentication, authorization, and tenant-isolation testing guide with principal/action/resource matrices, credential lifecycle cases, object-level access, cross-tenant boundary coverage, synthetic fixtures, and evidence checklist.
+- Chapter V index and API contract testing and schema validation guide covering OpenAPI 3.1.1, JSON Schema presence/nullability, HTTP method semantics, authorization, negative testing, and consumer compatibility.
 - Chapter VII first fictional investigation case study on duplicate records after a retry, including evidence timeline, competing hypotheses, bounded causal finding, controlled regression matrix, and handoff checklist.
 - Chapter VII root-cause verification and regression design guide with a fictional asynchronous search scenario and causal evidence checklist.
 - Chapter VII defect reporting and severity assessment guide with an original report structure, triage criteria and fictional mobile example.
@@ -16,7 +16,6 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 - Chapter IV guides on push notification delivery and installation, updates, and data migration.
 - Chapter IV guides on permissions, system interactions, and external link routing.
 - Chapter IV index and guides on mobile platform architecture, lifecycle, and state restoration.
-
 - Chapter III accessibility testing guide and reusable web regression checklist.
 - Chapter III guides on network failure and recovery, HTTP caching, and service worker offline behavior.
 - Chapter III guides on authentication, authorization, and session lifecycle testing, including access matrices and timeout boundaries.
@@ -35,6 +34,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Changed
 
+- Added Chapter V authentication, authorization, and tenant-isolation guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.
 - Fixed Chapter VII heading spacing so the planned-coverage section is separated from the preceding guide list, addressing the Markdown heading-spacing failure observed in documentation workflow run 30.
 - Updated Chapter VII navigation, handbook index, and roadmap to reflect the first published fictional investigation case study.
 - Upgraded and pinned the documentation workflow actions to Node.js 24-based action releases while retaining Node.js 22 for the Markdown tool. Local-link checks now run independently of Markdown lint failures after a successful checkout and documented the matching local validation commands.

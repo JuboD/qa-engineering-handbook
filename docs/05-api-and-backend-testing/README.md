@@ -5,10 +5,10 @@ API testing verifies observable service contracts, security boundaries, state tr
 ## Published guides
 
 - [API contract testing and schema validation](api-contract-testing-and-schema-validation.md) — OpenAPI and JSON Schema coverage, HTTP semantics, authorization, negative cases, and compatibility review.
+- [Authentication, authorization, and tenant-isolation testing](authentication-authorization-and-tenant-isolation.md) — principal/action/resource matrices, credential lifecycle, object-level access, and cross-tenant data boundaries.
 
 ## Planned coverage
 
-- Authentication, authorization, and tenant isolation in service layers.
 - Data integrity, transaction boundaries, concurrency, and idempotency.
 - Asynchronous APIs, queues, event delivery, and eventual consistency.
 - Pagination, filtering, sorting, and query semantics.
@@ -19,7 +19,7 @@ API testing verifies observable service contracts, security boundaries, state tr
 
 - Derive API tests from a versioned contract and operation semantics.
 - Distinguish schema conformance from business-rule correctness.
-- Test authentication separately from authorization.
+- Test authentication separately from authorization and tenant isolation.
 - Design safe tests for retries, concurrency, and persistent state.
 - Assess contract changes from the perspective of API consumers.
 

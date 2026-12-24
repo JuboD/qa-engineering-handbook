@@ -8,7 +8,7 @@ The handbook is developed incrementally. Only published destinations are linked.
 | II | [Test design techniques](02-test-design-techniques/README.md) | Initial technique collection published; review ongoing |
 | III | [Web application testing](03-web-application-testing/README.md) | Initial guide collection and regression checklist published; review ongoing |
 | IV | [Mobile application testing](04-mobile-application-testing/README.md) | Initial guide collection and regression checklist published; review ongoing |
-| V | [API and backend testing](05-api-and-backend-testing/README.md) | Initial contract and schema guide published; in progress |
+| V | [API and backend testing](05-api-and-backend-testing/README.md) | Contract/schema and authentication/authorization/tenant-isolation guides published; in progress |
 | VI | Gaming quality assurance | Planned |
 | VII | [Defect investigation and reporting](07-defect-investigation-and-reporting/README.md) | Three guides and first fictional investigation case study published; in progress |
 | VIII | Performance and reliability | Planned |
