@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter V data-integrity, transaction, concurrency, and idempotency guide with business invariants, atomicity/failure cases, concurrency anomaly patterns, retry semantics, persistence constraints, asynchronous side effects, and a fictional oversell investigation.
 - Chapter V authentication, authorization, and tenant-isolation testing guide with principal/action/resource matrices, credential lifecycle cases, object-level access, cross-tenant boundary coverage, synthetic fixtures, and evidence checklist.
 - Chapter V index and API contract testing and schema validation guide covering OpenAPI 3.1.1, JSON Schema presence/nullability, HTTP method semantics, authorization, negative testing, and consumer compatibility.
 - Chapter VII first fictional investigation case study on duplicate records after a retry, including evidence timeline, competing hypotheses, bounded causal finding, controlled regression matrix, and handoff checklist.
@@ -34,8 +35,9 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Changed
 
+- Added Chapter V data integrity, transaction, concurrency, and idempotency guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.
 - Added Chapter V authentication, authorization, and tenant-isolation guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.
-- Fixed Chapter VII heading spacing so the planned-coverage section is separated from the preceding guide list, addressing the Markdown heading-spacing failure observed in documentation workflow run 30.
+- Fixed Chapter VII heading spacing so the planned-coverage section is separated from the preceding guide list, addressing the Markdown heading-spacing failure observed in documentation workflow run 30; its local-link check had passed.
 - Updated Chapter VII navigation, handbook index, and roadmap to reflect the first published fictional investigation case study.
 - Upgraded and pinned the documentation workflow actions to Node.js 24-based action releases while retaining Node.js 22 for the Markdown tool. Local-link checks now run independently of Markdown lint failures after a successful checkout and documented the matching local validation commands.
 - Updated the main README, architecture status, and roadmap to reflect the current published content and remaining milestones.

@@ -43,7 +43,7 @@ Milestones describe intended work, not release promises. Ordering may change as 
 
 - [x] Publish Chapter V index and API contract testing and schema validation guide.
 - [x] Add authentication, authorization, and tenant-isolation testing.
-- [ ] Add data integrity, transaction, concurrency, and idempotency testing.
+- [x] Add data integrity, transaction, concurrency, and idempotency testing.
 - [ ] Add asynchronous API, queue, and eventual-consistency testing.
 - [ ] Review Chapter V coverage and compatibility guidance.
 - [ ] Develop Chapter VIII performance, reliability, and recovery testing.
