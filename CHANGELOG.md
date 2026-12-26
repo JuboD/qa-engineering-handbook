@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter V asynchronous API, queue, and eventual-consistency testing guide covering event contracts, delivery semantics, correlation versus idempotency, retries, ordering, dead-letter handling, bounded convergence assertions, failure windows, observability, and a fictional investigation.
 - Chapter V data-integrity, transaction, concurrency, and idempotency guide with business invariants, atomicity/failure cases, concurrency anomaly patterns, retry semantics, persistence constraints, asynchronous side effects, and a fictional oversell investigation.
 - Chapter V authentication, authorization, and tenant-isolation testing guide with principal/action/resource matrices, credential lifecycle cases, object-level access, cross-tenant boundary coverage, synthetic fixtures, and evidence checklist.
 - Chapter V index and API contract testing and schema validation guide covering OpenAPI 3.1.1, JSON Schema presence/nullability, HTTP method semantics, authorization, negative testing, and consumer compatibility.
@@ -35,6 +36,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Changed
 
+- Added Chapter V asynchronous API, queue, and eventual-consistency guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published and identify pagination/query semantics as the next topic.
 - Added Chapter V data integrity, transaction, concurrency, and idempotency guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.
 - Added Chapter V authentication, authorization, and tenant-isolation guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.
 - Fixed Chapter VII heading spacing so the planned-coverage section is separated from the preceding guide list, addressing the Markdown heading-spacing failure observed in documentation workflow run 30; its local-link check had passed.

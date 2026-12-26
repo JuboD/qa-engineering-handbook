@@ -7,10 +7,10 @@ API testing verifies observable service contracts, security boundaries, state tr
 - [API contract testing and schema validation](api-contract-testing-and-schema-validation.md) — OpenAPI and JSON Schema coverage, HTTP semantics, authorization, negative cases, and compatibility review.
 - [Authentication, authorization, and tenant-isolation testing](authentication-authorization-and-tenant-isolation.md) — principal/action/resource matrices, credential lifecycle, object-level access, and cross-tenant data boundaries.
 - [Data integrity, transaction, concurrency, and idempotency testing](data-integrity-transactions-concurrency-and-idempotency.md) — invariants, atomicity, concurrent anomalies, retry safety, persistence constraints, and asynchronous side effects.
+- [Asynchronous APIs, queues, and eventual-consistency testing](asynchronous-apis-queues-and-eventual-consistency.md) — event contracts, delivery semantics, retries, ordering, dead-letter handling, bounded convergence assertions, and end-to-end evidence.
 
 ## Planned coverage
 
-- Asynchronous APIs, queues, event delivery, and eventual consistency.
 - Pagination, filtering, sorting, and query semantics.
 - Service virtualization, dependency failures, and backend test environments.
 - Contract evolution and consumer-driven compatibility.
@@ -21,7 +21,7 @@ API testing verifies observable service contracts, security boundaries, state tr
 - Derive API tests from a versioned contract and operation semantics.
 - Distinguish schema conformance from business-rule correctness.
 - Test authentication separately from authorization and tenant isolation.
-- Design safe tests for retries, concurrency, and persistent state.
+- Design safe tests for retries, concurrency, persistent state, and asynchronous workflows.
 - Assess contract changes from the perspective of API consumers.
 
 Return to the [handbook index](../README.md).
