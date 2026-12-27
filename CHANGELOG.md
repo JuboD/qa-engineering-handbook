@@ -6,6 +6,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Added
 
+- Chapter V pagination, filtering, sorting, and query-semantics guide covering offset and cursor traversal, deterministic ordering, filter composition, OpenAPI query serialization, authorization boundaries, concurrent collection changes, error handling, and a fictional missing-record investigation.
 - Chapter V asynchronous API, queue, and eventual-consistency testing guide covering event contracts, delivery semantics, correlation versus idempotency, retries, ordering, dead-letter handling, bounded convergence assertions, failure windows, observability, and a fictional investigation.
 - Chapter V data-integrity, transaction, concurrency, and idempotency guide with business invariants, atomicity/failure cases, concurrency anomaly patterns, retry semantics, persistence constraints, asynchronous side effects, and a fictional oversell investigation.
 - Chapter V authentication, authorization, and tenant-isolation testing guide with principal/action/resource matrices, credential lifecycle cases, object-level access, cross-tenant boundary coverage, synthetic fixtures, and evidence checklist.
@@ -36,6 +37,7 @@ Notable project changes are recorded here. Dates use YYYY-MM-DD.
 
 ### Changed
 
+- Added Chapter V pagination, filtering, sorting, and query-semantics guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published and retain Chapter V technical review as the next milestone.
 - Added Chapter V asynchronous API, queue, and eventual-consistency guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published and identify pagination/query semantics as the next topic.
 - Added Chapter V data integrity, transaction, concurrency, and idempotency guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.
 - Added Chapter V authentication, authorization, and tenant-isolation guide to chapter navigation and handbook index; updated the API and reliability roadmap to mark this milestone published.

@@ -45,7 +45,7 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - [x] Add authentication, authorization, and tenant-isolation testing.
 - [x] Add data integrity, transaction, concurrency, and idempotency testing.
 - [x] Add asynchronous API, queue, and eventual-consistency testing.
-- [ ] Add pagination, filtering, sorting, and query-semantics testing.
+- [x] Add pagination, filtering, sorting, and query-semantics testing.
 - [ ] Review Chapter V coverage and compatibility guidance.
 - [ ] Develop Chapter VIII performance, reliability, and recovery testing.
 
