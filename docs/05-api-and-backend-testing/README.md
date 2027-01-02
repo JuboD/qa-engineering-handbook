@@ -9,10 +9,10 @@ API testing verifies observable service contracts, security boundaries, state tr
 - [Data integrity, transaction, concurrency, and idempotency testing](data-integrity-transactions-concurrency-and-idempotency.md) — invariants, atomicity, concurrent anomalies, retry safety, persistence constraints, and asynchronous side effects.
 - [Asynchronous APIs, queues, and eventual-consistency testing](asynchronous-apis-queues-and-eventual-consistency.md) — event contracts, delivery semantics, retries, ordering, dead-letter handling, bounded convergence assertions, and end-to-end evidence.
 - [Pagination, filtering, sorting, and query-semantics testing](pagination-filtering-sorting-and-query-semantics.md) — deterministic traversal, filter composition, query serialization, token handling, authorization, and concurrent collection changes.
+- [Service virtualization, dependency failures, and backend test environments](service-virtualization-and-dependency-failures.md) — test doubles, controlled faults, timeout ambiguity, retry budgets, independent business-state evidence, and environment isolation.
 
 ## Planned coverage
 
-- Service virtualization, dependency failures, and backend test environments.
 - Contract evolution and consumer-driven compatibility.
 - Review Chapter V coverage and compatibility guidance.
 

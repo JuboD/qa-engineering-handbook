@@ -46,6 +46,8 @@ Milestones describe intended work, not release promises. Ordering may change as 
 - [x] Add data integrity, transaction, concurrency, and idempotency testing.
 - [x] Add asynchronous API, queue, and eventual-consistency testing.
 - [x] Add pagination, filtering, sorting, and query-semantics testing.
+- [x] Add service virtualization, dependency failures, and backend test environments.
+- [ ] Add contract evolution and consumer-driven compatibility.
 - [ ] Review Chapter V coverage and compatibility guidance.
 - [ ] Develop Chapter VIII performance, reliability, and recovery testing.
 
